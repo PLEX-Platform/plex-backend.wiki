@@ -63,7 +63,7 @@ We're using the .NET CORE 5.0 SDK. So that SDK needs to be installed on your mac
 ## Setting up the docker database
 ### Prerequisites
 
-* <a href="https://docs.docker.com/get-docker/">Docker(latest version)</a>
+* <a href="https://docs.docker.com/get-docker/">Docker (latest version)</a>
 
 ### Steps
 1. Open a command line or powershell window
