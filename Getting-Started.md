@@ -72,6 +72,8 @@ We're using the .NET CORE 5.0 SDK. So that SDK needs to be installed on your mac
 3. After the downloading has completed the database should be up and running on port 1433
 4. if you visit the <a href="http://localhost:1433">url</a> it will show a empty response message this means the db is running on this port.
 
+**It can take a minute or two for the database to be fully ready take this into account when starting the database very shortly before trying to run the application**
+
 ## Setting up with Visual Studio
 
 ### Prerequisites
@@ -85,7 +87,7 @@ We're using the .NET CORE 5.0 SDK. So that SDK needs to be installed on your mac
 4. When the project is running navigate to <a href="https://localhost:3001/swagger/index.html">https://localhost:3001/swagger/index.html</a>
 
 Tips
-* If an error is shown when trying to start the application make sure the database is running, see above as to how
+* If an error is shown when trying to start the application make sure the database is running, see above how to do this
 * If an error about .net version and targetting make sure your visual studio is up to date
 * To check if API is working:
 <br/>Use https://localhost:3001/swagger/index.html click one of the API get requests and check for response.
@@ -103,7 +105,7 @@ Tips
 4. In the terminal command line use the command dotnet run
 
 Tips
-* If an error is shown when trying to start the application make sure the database is running, see above as to how
+* If an error is shown when trying to start the application make sure the database is running, see above how to do this
 * To check if API is working:
 <br/>Use https://localhost:3001/swagger/index.html click one of the API get requests and check for response.
 
@@ -121,6 +123,6 @@ Tips
 4. Now select PlexBackend.WebApi not the IIS version.
 
 Tips
-* If an error is shown when trying to start the application make sure the database is running, see above as to how
+* If an error is shown when trying to start the application make sure the database is running, see above how to do this
 * To check if API is working:
 <br/>Use https://localhost:3001/swagger/index.html click one of the API get requests and check for response.
