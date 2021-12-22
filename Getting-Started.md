@@ -43,21 +43,21 @@ We're using the .NET CORE 5.0 SDK. So that SDK needs to be installed on your mac
         Linux(Ubuntu)
     </summary>
 
-        1. Open the "Terminal"
+1. Open the "Terminal"
 
-        2. If you're running 16.04 Ubuntu LTS or up, you don't need to install "snap" since it is already pre-packaged
+2. If you're running 16.04 Ubuntu LTS or up, you don't need to install "snap" since it is already pre-packaged
 
-        3. Run this command: `sudo snap install dotnet-sdk --classic --channel=5.0`
+3. Run this command: `sudo snap install dotnet-sdk --classic --channel=5.0`
 
-        4. After the installation has finished, run this command: `sudo snap alias dotnet-sdk.dotnet dotnet`  so you can invoke the dotnet command from terminal.
+4. After the installation has finished, run this command: `sudo snap alias dotnet-sdk.dotnet dotnet`  so you can invoke the dotnet command from terminal.
 
-        5. Run: `sudo nano ~/.bashrc` and you will be able to edit the PATH variables. 
+5. Run: `sudo nano ~/.bashrc` and you will be able to edit the PATH variables. 
 
-        6. Add this to the end of the file: `export DOTNET_ROOT=/snap/dotnet-sdk/current`
+6. Add this to the end of the file: `export DOTNET_ROOT=/snap/dotnet-sdk/current`
 
-        7. Press <kbd> CTRL + X </kbd> to save the changes you made and exit the nano text editor
+7. Press <kbd> CTRL + X </kbd> to save the changes you made and exit the nano text editor
 
-        8. Run the command: `sudo dotnet --info` to verify if the installation completed. If everything went well, it should output the location and version of the dotnet installation
+8. Run the command: `sudo dotnet --info` to verify if the installation completed. If everything went well, it should output the location and version of the dotnet installation
 </details>
 
 ## Setting up the docker database
