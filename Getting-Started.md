@@ -120,7 +120,7 @@ Tips
 1. Clone the backend repository <a href="https://github.com/PLEX-Platform/plex-backend.git">link</a>
 2. Open the solution
 3. Go to Run -> Run or use <kbd>ctrl+alt+shift+r</kbd>.
-4. Now select PlexBackend.WebApi not the IIS version.
+4. Now select PlexBackend.WebApi, **not the IIS version.**
 
 Tips
 * If an error is shown when trying to start the application make sure the database is running, see above how to do this
