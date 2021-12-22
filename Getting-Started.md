@@ -6,7 +6,7 @@ The backend consist of the following services:
 * API (https://localhost:3001)
 * Database
 
-## ASP.NET Core ##
+## ASP.NET Core SDK##
 We're using the .NET CORE 5.0 SDK. So that SDK needs to be installed on your machine. There currently are no plans to migrate to the 6.0 SDK but it could be something we might consider.  
 
 
