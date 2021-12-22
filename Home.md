@@ -1,6 +1,8 @@
 # What is Plex?
 
-During their studies at the FHICT students will be working on multiple projects with other students. Plex is a platform created to help simplify the process of dividing students into groups. It allows the semester owner to create a selection of projects from the <a href="https://dex.software/home">DEX-platform</a> to share with their students. The students can then rank the projects so that the teacher can see which project they would prefer to work on.
+During their studies FHICT students will work on multiple group projects. The semester owner needs to select a number of projects and share them with his students. The students will then be able to see the details of the projects the semester owner selected for them. The students will then be able to submit their preference of the available projects. The semester owner can then use the students preferences to divide the students into groups.
+
+The purpose of plex is to simplify this process for both the student and teacher by centralizing and automating this process. Plex should help reduce the workload of the semester owner aswell as provide a more user friendly experience for the students.
 
 ## Get started with developing
 
