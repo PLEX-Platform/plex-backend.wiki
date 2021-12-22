@@ -53,7 +53,7 @@ Tips
 * To check if API is working:
 <br/>Use https://localhost:3001/swagger/index.html click one of the API get requests and check for response.
 
-## Setup with Rider
+## Setting up with Rider
 
 ### Prerequisites
 * <a href="https://git-scm.com/book/en/v2/Getting-Started-Installing-Git">Git</a>
