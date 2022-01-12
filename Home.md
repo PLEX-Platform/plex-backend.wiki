@@ -6,7 +6,7 @@ The purpose of plex is to simplify this process for both the student and teacher
 
 ## Get started with developing
 
-1. <a href="https://github.com/PLEX-Platform/plex-backend/wiki/Getting-Started">Getting Started</a>
+* <a href="https://github.com/PLEX-Platform/plex-backend/wiki/Getting-Started">Getting Started</a>
 
 ## Dependecies
 * <a href="https://github.com/PLEX-Platform/plex-backend/wiki/Dependecies">All the frameworks and libraries that are being used in the project</a>
