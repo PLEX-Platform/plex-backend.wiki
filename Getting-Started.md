@@ -71,7 +71,7 @@ We're using the .NET CORE 5.0 SDK. So that SDK needs to be installed on your mac
 2. run the following command:
  <kbd>docker run -p 1401:1433 --env ACCEPT_EULA=Y --env SA_PASSWORD=Password123! --name plex-db -d mcr.microsoft.com/mssql/server:2019-latest</kbd>
 3. After the downloading has completed the database should be up and running on port 1433
-4. if you visit the <a href="http://localhost:1433">url</a> it will show a empty response message this means the db is running on this port.
+4. if you visit the <a href="http://localhost:1401">url</a> it will show a empty response message this means the db is running on this port.
 
 **It can take a minute or two for the database to be fully ready take this into account when starting the database very shortly before trying to run the application**
 
